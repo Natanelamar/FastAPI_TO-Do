@@ -1,0 +1,41 @@
+# Python (FastAPI)
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.db
+*.log
+*.env
+*.env.*
+*.DS_Store
+*.egg-info/
+dist/
+build/
+*.bak
+*.swp
+.venv/
+venv/
+pip-log.txt
+
+# Alembic (migrations)
+alembic/versions/*.pyc
+
+# VSCode
+.vscode/
+
+# macOS
+.DS_Store
+
+# Angular (client)
+client/node_modules/
+client/dist/
+client/.angular/cache/
+client/.angular/*
+client/.env
+client/.env.*
+
+# Logs
+*.log
+
+# Environment and secrets
+.env
+.env.*

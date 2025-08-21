@@ -1,0 +1,17 @@
+version: '3.8'  # YAML syntax version used by Docker Compose
+
+services:
+  db:                     # The name of the service (container)
+    image: postgres:16    # The Docker image to use
+    restart: always       # Automatically restart if the container crashes
+    environment:          # Environment variables passed into the container
+      POSTGRES_DB: todo_db
+      POSTGRES_USER: todo_user
+      POSTGRES_PASSWORD: secret123
+    ports:                # Expose container ports to your local machine
+      - "5432:5432"
+    volumes:              # Persistent data volume
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:                  # Define named volumes for persistent storage
+  postgres_data:
